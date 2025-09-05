@@ -1,0 +1,43 @@
+#name { 
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color:gold;
+    font-size:30px ;
+    text-decoration: underline coral;
+    letter-spacing: 0.1;
+    text-align: left;
+}
+.sub{
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color:gold;
+    font-size:30px ;
+     text-decoration: underline coral;
+     
+}
+#back{
+    background-color: rgb(30, 56, 107)
+}
+.para{
+     color:lightgoldenrodyellow;
+    font-size: 24px ;
+    text-transform: capitalize;
+    word-spacing: 0.1;
+    text-align: justify;
+}
+ul>li {
+    
+     color:lightgoldenrodyellow;
+    font-size: 24px ;
+    text-transform: capitalize;
+     word-spacing:0.1 ;
+
+
+}
+#im{
+    color: goldenrod;
+}
+a{
+    text-decoration: none;
+}
+abbr{
+     text-decoration: none;
+}

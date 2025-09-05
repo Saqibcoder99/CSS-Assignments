@@ -1,0 +1,22 @@
+.head { 
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color:gold;
+    
+}
+.sub{
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color:gold;
+     
+}
+.back{
+    background-color: hsla(220, 93%, 18% )
+}
+.para{
+    color:goldenrod;
+    font-size: larger ;
+
+}
+#im{
+    color:lightgoldenrodyellow;
+    
+}
