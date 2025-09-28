@@ -1,0 +1,398 @@
+* {
+
+    margin: 0;
+    border: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    height: 173px;
+    width: 100%;
+    background-color: rgba(211, 205, 205, 0.5);
+
+    /** International donars**/
+}
+
+.international-donars {
+    color: rgb(72, 71, 71);
+    display: flex;
+    align-items: center;
+    height: 70px;
+    width: 100%;
+
+}
+
+.international-donars span {
+    font-weight: 500;
+    font-size: 0.9rem;
+    padding-left: 6%;
+    padding-right: 15px;
+}
+
+.international-donars img {
+    padding-right: 23px;
+}
+
+.search-select {
+    margin-left: 50%;
+    font-size: 15px;
+    padding: 8px;
+    border: 1px solid gray;
+}
+
+.international-donars img:hover {
+    cursor: pointer;
+}
+
+.search-select:hover {
+    cursor: pointer;
+}
+
+/** navbar **/
+.navbar {
+    height: 100px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    color: rgb(72, 71, 71);
+}
+
+.navbar img {
+    padding-left: 6%;
+    padding-right: 12%;
+}
+
+.navbar ul li {
+    display: inline-block;
+    padding-right: 23px;
+}
+
+.navbar ul li:hover {
+    text-decoration: underline;
+    text-decoration-color: yellowgreen;
+    cursor: pointer;
+}
+
+.navbar button {
+    margin-right: 5px;
+    padding: 8px;
+    font-size: 15px;
+    color: white;
+    background-color: #2563eb;
+    border: none;
+    border-radius: 4px;
+}
+
+.navbar button:hover {
+    cursor: pointer;
+    background-color: yellowgreen;
+}
+
+/** container**/
+/** Panel-1**/
+.panel-1 {
+    height: 600px;
+    width: 100%;
+}
+
+.panel-1 img {
+    float: right;
+    display: flex;
+    padding-top: 2%;
+    padding-right: 8%;
+}
+
+.introduction {
+    font-size: 40px;
+    padding-top: 90px;
+    padding-left: 150px;
+    padding-right: 720px;
+    padding-bottom: 40px;
+    font-weight: 550;
+
+}
+
+.introduction span {
+    color: yellowgreen;
+}
+
+.NGO-offering {
+    font-size: 23px;
+    padding-left: 150px;
+    padding-right: 720px;
+    padding-bottom: 10px;
+    font-weight: 550;
+}
+
+.NGO-offering span {
+    color: #2563eb;
+}
+
+.panel-1 p {
+    padding-top: 15px;
+    padding-left: 150px;
+    padding-right: 720px;
+    padding-bottom: 10px;
+    color: #403b3b;
+    font-size: 19px;
+}
+
+.panel-1 button {
+    padding: 10px 30px;
+    color: #403b3b;
+    font-size: 19px;
+    cursor: pointer;
+    margin-left: 150px;
+}
+
+/** Panel 2**/
+.panel-2 {
+    height: 800px;
+}
+
+.donation-box {
+    height: 150px;
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #b6ef4933;
+    border-radius: 10px;
+    padding: 0px 30px;
+    margin: 0px 10%;
+}
+
+.box-1 {
+
+    background-color: #424242;
+    border: 1px solid #424242;
+    border-bottom-left-radius: 5px;
+    border-top-left-radius: 5px;
+    color: #fff;
+    height: 26px;
+    width: 50px;
+    margin: 75px 0px;
+    font-size: 15px;
+    padding: 1%;
+}
+
+.box-2 {
+    padding: 1.1% 0%;
+    height: 22px;
+    width: 100px;
+    margin: 75px 0px;
+}
+
+.box-3 {
+    background-color: #424242;
+    border: 1px solid #424242;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 1%;
+    margin: 75px 0px;
+    height: 26px;
+    width: 30px;
+}
+
+.donation-amount {
+    align-items: center;
+    cursor: pointer;
+    display: flex;
+    flex-wrap: wrap;
+    height: 100%;
+    justify-content: space-between;
+    margin-left: 35px;
+}
+
+.donation-amount span {
+    background-color: white;
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0px 0px 10px;
+    margin-right: 15px;
+    padding: 16px 24px;
+    border-radius: 8px;
+}
+
+.donation-amount span:hover {
+    background-color: black;
+    color: white;
+}
+
+.donation-amount button {
+    background-color: yellowgreen;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    padding: 16px 32px;
+    cursor: pointer;
+
+}
+
+.hospital-img {
+    margin: 0px 10%;
+    margin-top: 30px;
+    position: relative;
+    cursor: pointer;
+}
+
+.hospital-img button {
+    background-color: yellowgreen;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    border: 1px solid #2563eb;
+    padding: 16px 42px;
+    cursor: pointer;
+    position: absolute;
+    right: 0px;
+    bottom: 15px;
+}
+
+.panel-3 {
+    height: 600px;
+    justify-items: center;
+}
+
+.panel-3 h2 {
+    font-size: 38px;
+    margin-bottom: 80px;
+}
+
+.cards {
+    margin-top: 45px;
+    margin-left: 74px;
+}
+
+.card-1 {
+    position: relative;
+}
+
+.card-2 {
+    position: relative;
+}
+
+.card-3 {
+    position: relative;
+}
+
+.cards span img {
+    margin-right: 20px;
+    border-radius: 10px;
+}
+
+.card-1 p {
+    position: absolute;
+    top: -260px;
+    left: 25%;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.card-2 p {
+    position: absolute;
+    right: 30%;
+    bottom: 250px;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.card-1 button {
+    position: absolute;
+    bottom: 15px;
+    right: 35px;
+    left: 25px;
+    background-color: yellowgreen;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 10px 24px;
+}
+
+.card-2 button {
+    position: absolute;
+    bottom: 15px;
+    right: 45px;
+    left: 30px;
+    background-color: yellowgreen;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 10px 24px;
+}
+
+.card-3 button {
+    position: absolute;
+    bottom: 15px;
+    right: 45px;
+    left: 30px;
+    background-color: yellowgreen;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 10px 24px;
+}
+
+.panel-4 {
+    height: 250px;
+    width: 83%;
+    margin: 0px 10%;
+    margin-bottom: 15px;
+    text-align: center;
+    justify-items: center;
+    background-color: #0d6db7;
+}
+
+.panel-4 h2 {
+    font-size: 32px;
+    font-weight: 600;
+    color: white;
+    padding-top: 45px;
+    padding-bottom: 17px;
+}
+
+.panel-4 input {
+    height: 50px;
+    font-size: 16px;
+    color: white;
+    padding-left: 12px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    border: 1px solid white;
+    background-color: #0d6db7;
+    outline: none;
+}
+
+.panel-4 button {
+    height: 50px;
+    width: 100%;
+    font-weight: 600;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+}
+
+.footer {
+    height: 600px;
+    width: 100%;
+    color: white;
+    font-weight: bold;
+    background-color: #403b3b; 
+    
+    background-image:linear-gradient(rgba(255,255,255,0.5),rgba(255,255,255,0.5)),
+    url("https://saylaniwelfare.com/static/media/upcoming_background.a669f19ea2aee3c7e10f.png");
+      background-repeat: no-repeat;
+}
+
